@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Setup - Battleship</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1 id="player-label" class="title">Player 1 Setup</h1>
+    </div>
+    <div class="game-area">
+      <div class="modern-board" id="setup-board"></div>
+      <div class="button-group">
+        <div class="ship-group" id="ship-container">
+          <button class="ship-btn modern-button" draggable="true" data-ship="carrier">🚢 Carrier (5)</button>
+          <button class="ship-btn modern-button" draggable="true" data-ship="battleship">🚢 Battleship (4)</button>
+          <button class="ship-btn modern-button" draggable="true" data-ship="cruiser">🚢 Cruiser (3)</button>
+          <button class="ship-btn modern-button" draggable="true" data-ship="submarine">🚢 Submarine (3)</button>
+          <button class="ship-btn modern-button" draggable="true" data-ship="destroyer">🚢 Destroyer (2)</button>
+        </div>
+        <button id="toggle-orient" class="modern-button">Orientation: Horizontal ↔</button>
+        <button id="random-btn" class="modern-button">Auto-Place Random</button>
+        <button id="ready-btn" class="modern-button">Ready</button>
+        <a href="index.html" class="modern-button">Back</a>
+      </div>
+    </div>
+  </div>
+  <canvas id="particle-canvas"></canvas>
+</body>
+</html>

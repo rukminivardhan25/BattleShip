@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rules - Battleship</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <canvas id="particle-canvas"></canvas>
+  <div class="container">
+    <div class="card-new-1">
+      <h1 class="title">Rules</h1>
+      <div class="rules-content">
+        <h2>Game Overview</h2>
+        <p>Battleship is a strategic two-player game where the objective is to sink all of your opponent's ships before they sink yours. Played on a 10×10 grid, players take turns guessing coordinates to locate and destroy enemy ships.</p>
+
+        <h2>Game Setup</h2>
+        <p><strong>Grid:</strong> The game is played on a 10×10 grid, with coordinates ranging from (0,0) to (9,9).</p>
+        <p><strong>Ship Types and Sizes:</strong></p>
+        <ul>
+          <li>Carrier: 5 cells</li>
+          <li>Battleship: 4 cells</li>
+          <li>Cruiser: 3 cells</li>
+          <li>Submarine: 3 cells</li>
+          <li>Destroyer: 2 cells</li>
+        </ul>
+        <p><strong>Placement Rules:</strong> Each player must place one of each ship type on their grid. Ships can be placed horizontally or vertically, but they cannot overlap, extend beyond the grid, or be placed diagonally. Players can place ships manually by clicking cells or use the random placement option.</p>
+
+        <h2>Gameplay</h2>
+        <p><strong>Turns:</strong> Players alternate turns. On your turn, click a cell on the opponent's grid to select your attack target (highlighted with ⚪). Confirm your attack by clicking 'Hand Over Turn' to register the result.</p>
+        <p><strong>Attack Results:</strong></p>
+        <ul>
+          <li><strong>Hit:</strong> 🔴 explosion - Indicates a ship was struck. If all cells of a ship are hit, it sinks.</li>
+          <li><strong>Miss:</strong> 🌊 splash - Indicates no ship was present at the targeted cell.</li>
+          <li><strong>Sink:</strong> 🚢 sinking - Occurs when all cells of a ship are hit, marked with a sinking animation.</li>
+        </ul>
+        <p><strong>Turn Confirmation:</strong> Attacks are only finalized when you click 'Hand Over Turn'. You can change your target by clicking another cell before confirming.</p>
+
+        <h2>Winning the Game</h2>
+        <p><strong>Objective:</strong> The game ends when one player sinks all five of their opponent's ships. The last player to sink a ship is declared the winner.</p>
+        <p><strong>Scoring:</strong> Tracks total moves and hit accuracy (percentage of hits out of total moves), displayed on the game over screen.</p>
+
+        <h2>Additional Rules</h2>
+        <p><strong>Single Placement:</strong> Each ship type can only be placed once per player.</p>
+        <p><strong>No Repeats:</strong> Once a cell is attacked (hit or miss), it cannot be targeted again.</p>
+        <p><strong>Fair Play:</strong> Players should not reveal their ship placements to the opponent during the game.</p>
+      </div>
+      <div class="button-group">
+        <a href="setup.html" class="modern-button">Start Game</a>
+        <a href="index.html" class="modern-button">Back</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
